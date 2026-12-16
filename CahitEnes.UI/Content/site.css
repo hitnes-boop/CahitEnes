@@ -1,0 +1,63 @@
+.form-box { max-width: 560px; }
+
+/* Ana sayfa */
+html { scroll-behavior: smooth; }
+.site { background: #f4f5fb; color: #1e1b3a; }
+.site .container { max-width: 1000px; }
+
+/* Üst menü */
+.top { background: #17143a; padding: 16px 0; position: sticky; top: 0; z-index: 10; }
+.top .container { display: flex; justify-content: space-between; }
+.top .brand { color: white; font-weight: 700; }
+.top a { color: #c9c6ee; text-decoration: none; margin-left: 24px; }
+.top a:hover { color: white; }
+
+/* Başlık alanı */
+.hero { background: linear-gradient(135deg, #17143a, #4f46e5); color: white; text-align: center; padding: 64px 0 72px; }
+.avatar { width: 96px; height: 96px; margin: 0 auto 20px; border-radius: 50%; background: white; color: #4f46e5; font-size: 32px; font-weight: 700; line-height: 96px; }
+.hero h1 { font-size: 2.8rem; font-weight: 800; }
+.hero p { font-size: 1.2rem; color: #d9d7fb; margin-bottom: 28px; }
+.hero-btn { display: inline-block; margin: 4px; padding: 10px 24px; border-radius: 30px; border: 2px solid white; background: white; color: #4f46e5; font-weight: 600; text-decoration: none; }
+.hero-btn.outline { background: transparent; color: white; }
+
+/* Bölümler */
+.site section { padding-top: 56px; scroll-margin-top: 40px; }
+.site h2 { font-size: 1.6rem; font-weight: 700; margin-bottom: 24px; }
+.site h2::after { content: ""; display: block; width: 48px; height: 4px; margin-top: 8px; border-radius: 4px; background: #4f46e5; }
+.box { background: white; border-radius: 16px; padding: 24px; height: 100%; box-shadow: 0 8px 24px rgba(30, 27, 58, 0.07); }
+.box h3 { font-size: 1.2rem; font-weight: 700; }
+.box p { color: #55536e; margin-bottom: 8px; }
+.about { font-size: 1.1rem; line-height: 1.8; }
+
+/* Yetenek çubukları */
+.skill { display: flex; justify-content: space-between; font-weight: 600; font-size: 0.9rem; }
+.bar { height: 8px; border-radius: 8px; background: #e8e7f6; margin: 4px 0 14px; }
+.bar div { height: 100%; border-radius: 8px; background: #4f46e5; }
+
+/* Projeler */
+.project { border-top: 5px solid #4f46e5; transition: transform 0.2s; }
+.project:hover { transform: translateY(-6px); }
+.category { display: inline-block; background: #eeedfd; color: #4f46e5; border-radius: 20px; padding: 2px 12px; font-size: 0.8rem; font-weight: 600; margin-bottom: 12px; }
+.timeline { border-left: 5px solid #4f46e5; margin-bottom: 16px; }
+
+.send { background: #4f46e5; color: white; border: 0; border-radius: 30px; padding: 10px 28px; font-weight: 600; }
+.site footer { text-align: center; padding: 40px 0; color: #77759a; }
+
+/* Yönetim paneli ve giriş sayfası */
+.top .logout { color: #ffc75f; }
+.admin h3 { font-size: 1.6rem; font-weight: 700; margin-bottom: 20px; }
+.admin h3::after { content: ""; display: block; width: 48px; height: 4px; margin-top: 8px; border-radius: 4px; background: #4f46e5; }
+.admin .form-box { background: white; border-radius: 16px; padding: 24px; box-shadow: 0 8px 24px rgba(30, 27, 58, 0.07); }
+.admin .table { background: white; box-shadow: 0 8px 24px rgba(30, 27, 58, 0.07); }
+.admin .table th { background: #eeedfd; color: #4f46e5; }
+.admin .table a { color: #4f46e5; }
+.admin .table a.text-danger { color: #dc3545; }
+.admin .btn { border-radius: 30px; padding: 8px 24px; }
+.admin .btn-primary { background: #4f46e5; border-color: #4f46e5; }
+.admin .btn-link { color: #4f46e5; }
+
+.login { min-height: 100vh; display: flex; align-items: center; background: linear-gradient(135deg, #17143a, #4f46e5); }
+.login form { width: 100%; }
+.site.login .form-box { max-width: 380px; text-align: center; }
+.login .avatar { background: #4f46e5; color: white; }
+.login h3::after { margin-left: auto; margin-right: auto; }

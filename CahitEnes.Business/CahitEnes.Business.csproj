@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CahitEnes.Core\CahitEnes.Core.csproj" />
+    <ProjectReference Include="..\CahitEnes.Entity\CahitEnes.Entity.csproj" />
+    <ProjectReference Include="..\CahitEnes.DTO\CahitEnes.DTO.csproj" />
+    <ProjectReference Include="..\CahitEnes.DataProvider\CahitEnes.DataProvider.csproj" />
+  </ItemGroup>
+
+</Project>

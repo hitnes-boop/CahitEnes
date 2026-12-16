@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6A1F3B52-9C1E-4C3B-9A57-2D4E8F0B7C11}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>CahitEnes.UI</RootNamespace>
+    <AssemblyName>CahitEnes.UI</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <OutputPath>bin\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
+    <RuntimeIdentifiers>win</RuntimeIdentifiers>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">17.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\site.css" />
+    <Content Include="Default.aspx" />
+    <Compile Include="Default.aspx.cs"><DependentUpon>Default.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
+    <Compile Include="Default.aspx.designer.cs"><DependentUpon>Default.aspx</DependentUpon></Compile>
+    <Content Include="Giris.aspx" />
+    <Compile Include="Giris.aspx.cs"><DependentUpon>Giris.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
+    <Compile Include="Giris.aspx.designer.cs"><DependentUpon>Giris.aspx</DependentUpon></Compile>
+    <Content Include="Web.config" />
+    <Content Include="Yonetim\Deneyimler.aspx" />
+    <Compile Include="Yonetim\Deneyimler.aspx.cs"><DependentUpon>Deneyimler.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
+    <Compile Include="Yonetim\Deneyimler.aspx.designer.cs"><DependentUpon>Deneyimler.aspx</DependentUpon></Compile>
+    <Content Include="Yonetim\Hakkimda.aspx" />
+    <Compile Include="Yonetim\Hakkimda.aspx.cs"><DependentUpon>Hakkimda.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
+    <Compile Include="Yonetim\Hakkimda.aspx.designer.cs"><DependentUpon>Hakkimda.aspx</DependentUpon></Compile>
+    <Content Include="Yonetim\Kategoriler.aspx" />
+    <Compile Include="Yonetim\Kategoriler.aspx.cs"><DependentUpon>Kategoriler.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
+    <Compile Include="Yonetim\Kategoriler.aspx.designer.cs"><DependentUpon>Kategoriler.aspx</DependentUpon></Compile>
+    <Content Include="Yonetim\Mesajlar.aspx" />
+    <Compile Include="Yonetim\Mesajlar.aspx.cs"><DependentUpon>Mesajlar.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
+    <Compile Include="Yonetim\Mesajlar.aspx.designer.cs"><DependentUpon>Mesajlar.aspx</DependentUpon></Compile>
+    <Content Include="Yonetim\Projeler.aspx" />
+    <Compile Include="Yonetim\Projeler.aspx.cs"><DependentUpon>Projeler.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
+    <Compile Include="Yonetim\Projeler.aspx.designer.cs"><DependentUpon>Projeler.aspx</DependentUpon></Compile>
+    <Content Include="Yonetim\Yetenekler.aspx" />
+    <Compile Include="Yonetim\Yetenekler.aspx.cs"><DependentUpon>Yetenekler.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
+    <Compile Include="Yonetim\Yetenekler.aspx.designer.cs"><DependentUpon>Yetenekler.aspx</DependentUpon></Compile>
+    <Content Include="Yonetim\Yonetim.Master" />
+    <Compile Include="Yonetim\Yonetim.Master.cs"><DependentUpon>Yonetim.Master</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
+    <Compile Include="Yonetim\Yonetim.Master.designer.cs"><DependentUpon>Yonetim.Master</DependentUpon></Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CahitEnes.Business\CahitEnes.Business.csproj" />
+    <ProjectReference Include="..\CahitEnes.DTO\CahitEnes.DTO.csproj" />
+    <ProjectReference Include="..\CahitEnes.Entity\CahitEnes.Entity.csproj" />
+    <ProjectReference Include="..\CahitEnes.Core\CahitEnes.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="EntityFramework"><Version>6.5.1</Version></PackageReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="Exists('$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets')" />
+  <!-- SQL Server sağlayıcısı bin klasörüne kopyalanır -->
+  <Target Name="SqlSaglayicisiniKopyala" AfterTargets="Build">
+    <Copy SourceFiles="$(NuGetPackageRoot)entityframework\6.5.1\lib\net45\EntityFramework.SqlServer.dll" DestinationFolder="$(OutputPath)" SkipUnchangedFiles="true" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>5080</DevelopmentServerPort>
+          <IISUrl>http://localhost:5080/</IISUrl>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

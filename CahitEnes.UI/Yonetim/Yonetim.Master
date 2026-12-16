@@ -1,0 +1,34 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Yonetim.Master.cs" Inherits="CahitEnes.UI.Yonetim.YonetimMaster" %>
+<!DOCTYPE html>
+<html lang="tr">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yönetim Paneli</title>
+    <link rel="stylesheet" href="../Content/bootstrap.min.css" />
+    <link rel="stylesheet" href="../Content/site.css" />
+</head>
+<body class="site admin">
+    <form id="form1" runat="server">
+        <nav class="top mb-4">
+            <div class="container">
+                <span class="brand">Yönetim Paneli</span>
+                <div>
+                <a href="Hakkimda.aspx">Hakkımda</a>
+                <a href="Kategoriler.aspx">Kategoriler</a>
+                <a href="Projeler.aspx">Projeler</a>
+                <a href="Yetenekler.aspx">Yetenekler</a>
+                <a href="Deneyimler.aspx">Deneyimler</a>
+                <a href="Mesajlar.aspx">Mesajlar</a>
+                <a href="../Default.aspx">Siteyi gör</a>
+                <asp:LinkButton ID="btnLogout" runat="server" CssClass="logout"
+                    OnClick="btnLogout_Click" CausesValidation="false">Çıkış</asp:LinkButton>
+                </div>
+            </div>
+        </nav>
+        <div class="container">
+            <asp:ContentPlaceHolder ID="Content" runat="server" />
+        </div>
+    </form>
+</body>
+</html>
