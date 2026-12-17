@@ -26,6 +26,9 @@ namespace CahitEnes.UI
                     litName.Text = about.FullName;
                     litTitle.Text = about.Title;
                     litDescription.Text = about.Description;
+                    imgPhoto.ImageUrl = about.ImageUrl;
+                    imgPhoto.AlternateText = about.FullName;
+                    imgPhoto.Visible = !string.IsNullOrEmpty(about.ImageUrl);
                     lnkEmail.Text = Server.HtmlEncode(about.Email);
                     lnkEmail.NavigateUrl = "mailto:" + about.Email;
 
@@ -43,13 +46,15 @@ namespace CahitEnes.UI
 
             using (var skillService = new SkillService())
             {
-                rptSkills.DataSource = skillService.GetAll();
+                var skills = skillService.GetAll();
+                rptSkills.DataSource = skills;
                 rptSkills.DataBind();
             }
 
             using (var projectService = new ProjectService())
             {
-                rptProjects.DataSource = projectService.GetAll();
+                var projects = projectService.GetAll();
+                rptProjects.DataSource = projects;
                 rptProjects.DataBind();
             }
 
@@ -66,6 +71,7 @@ namespace CahitEnes.UI
             {
                 Name = txtName.Text.Trim(),
                 Email = txtEmail.Text.Trim(),
+                Subject = txtSubject.Text.Trim(),
                 Content = txtContent.Text.Trim(),
                 CreatedDate = DateTime.Now
             };
@@ -79,7 +85,7 @@ namespace CahitEnes.UI
                 if (errors.Count == 0)
                 {
                     lblSuccess.Visible = true;
-                    txtName.Text = txtEmail.Text = txtContent.Text = "";
+                    txtName.Text = txtEmail.Text = txtSubject.Text = txtContent.Text = "";
                 }
             }
         }

@@ -3,6 +3,8 @@ namespace CahitEnes.UI
 {
     public partial class Default
     {
+        protected global::System.Web.UI.WebControls.Image imgPhoto;
+        protected global::System.Web.UI.WebControls.TextBox txtSubject;
         protected global::System.Web.UI.WebControls.Literal litName;
         protected global::System.Web.UI.WebControls.Literal litTitle;
         protected global::System.Web.UI.WebControls.Literal litDescription;

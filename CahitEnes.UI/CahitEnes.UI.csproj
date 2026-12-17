@@ -29,6 +29,9 @@
     <Content Include="Content\bootstrap.min.css" />
     <Content Include="Content\site.css" />
     <Content Include="Content\foto.jpg" />
+    <Content Include="Content\projeler\alerjenhat.jpg" />
+    <Content Include="Content\projeler\randevu.jpg" />
+    <Content Include="Content\projeler\tarim.jpg" />
     <Content Include="Default.aspx" />
     <Compile Include="Default.aspx.cs"><DependentUpon>Default.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
     <Compile Include="Default.aspx.designer.cs"><DependentUpon>Default.aspx</DependentUpon></Compile>

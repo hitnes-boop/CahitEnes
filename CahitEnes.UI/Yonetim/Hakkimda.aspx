@@ -14,6 +14,8 @@
         <asp:TextBox ID="txtEmail" runat="server" CssClass="form-control mb-2" />
         <label>GitHub profil adresi (isteğe bağlı)</label>
         <asp:TextBox ID="txtGithubUrl" runat="server" CssClass="form-control mb-2" placeholder="https://github.com/kullaniciadi" />
+        <label>Görsel adresi (ör. Content/projeler/resim.jpg)</label>
+        <asp:TextBox ID="txtImageUrl" runat="server" CssClass="form-control mb-2" />
         <asp:Button ID="btnSave" runat="server" Text="Kaydet" CssClass="btn btn-primary" OnClick="btnSave_Click" />
         <asp:Button ID="btnClear" runat="server" Text="Temizle" CssClass="btn btn-secondary" OnClick="btnClear_Click" />
     </div>

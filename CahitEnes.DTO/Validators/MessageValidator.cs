@@ -11,6 +11,8 @@ namespace CahitEnes.DTO.Validators
                 .MaximumLength(100).WithMessage("Ad en fazla 100 karakter olabilir");
             RuleFor(x => x.Email).NotEmpty().WithMessage("E-posta boş olamaz")
                 .EmailAddress().WithMessage("Geçerli bir e-posta yazın");
+            RuleFor(x => x.Subject).NotEmpty().WithMessage("Konu boş olamaz")
+                .MaximumLength(150).WithMessage("Konu en fazla 150 karakter olabilir");
             RuleFor(x => x.Content).NotEmpty().WithMessage("Mesaj boş olamaz")
                 .MaximumLength(1000).WithMessage("Mesaj en fazla 1000 karakter olabilir");
         }

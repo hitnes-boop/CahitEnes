@@ -8,6 +8,7 @@ namespace CahitEnes.UI.Yonetim
         protected global::System.Web.UI.WebControls.TextBox txtTitle;
         protected global::System.Web.UI.WebControls.TextBox txtDescription;
         protected global::System.Web.UI.WebControls.TextBox txtGithubUrl;
+        protected global::System.Web.UI.WebControls.TextBox txtImageUrl;
         protected global::System.Web.UI.WebControls.DropDownList ddlCategoryId;
         protected global::System.Web.UI.WebControls.Button btnSave;
         protected global::System.Web.UI.WebControls.Button btnClear;

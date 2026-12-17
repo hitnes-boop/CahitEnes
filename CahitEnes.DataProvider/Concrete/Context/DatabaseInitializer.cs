@@ -15,7 +15,8 @@ namespace CahitEnes.DataProvider.Concrete.Context
                 Title = "Yazılım Geliştirici Adayı",
                 Description = "Ben Cahit Enes Hosanlı. Manisa Celal Bayar Üniversitesi'nde Bilgisayar Programcılığı okuyorum. Yazılım geliştirmeyle ilgileniyor, C#, ASP.NET ve veritabanı konularında kendimi geliştiriyorum.",
                 Email = "eneshosanli60@gmail.com",
-                GithubUrl = "https://github.com/hitnes-boop"
+                GithubUrl = "https://github.com/hitnes-boop",
+                ImageUrl = "Content/foto.jpg"
             });
 
             var web = new Category { Name = "Web" };
@@ -25,9 +26,9 @@ namespace CahitEnes.DataProvider.Concrete.Context
             context.Categories.Add(mobil);
             context.Categories.Add(uygulama);
 
-            context.Projects.Add(new Project { Title = "AlerjenHat", Description = "Üretim sistemindeki ürünlerin hangisinde alerjen olduğunu, daha önce hangisinde bulunduğunu ve hangi temizliğin gerektiğini söyleyen uygulama.", Category = uygulama });
-            context.Projects.Add(new Project { Title = "Randevu Planım", Description = "Kullanıcıların randevu seçip saat ve ödeme atayabildiği mobil uygulama.", Category = mobil });
-            context.Projects.Add(new Project { Title = "Akıllı Tarım", Description = "Çiftçilerin toprak parseli seçip hangi parsele ne ekebileceğini gördüğü web sitesi.", Category = web });
+            context.Projects.Add(new Project { Title = "AlerjenHat", Description = "Üretim sistemindeki ürünlerin hangisinde alerjen olduğunu, daha önce hangisinde bulunduğunu ve hangi temizliğin gerektiğini söyleyen uygulama.", Category = uygulama, ImageUrl = "Content/projeler/alerjenhat.jpg" });
+            context.Projects.Add(new Project { Title = "Randevu Planım", Description = "Kullanıcıların randevu seçip saat ve ödeme atayabildiği mobil uygulama.", Category = mobil, ImageUrl = "Content/projeler/randevu.jpg" });
+            context.Projects.Add(new Project { Title = "Akıllı Tarım", Description = "Çiftçilerin toprak parseli seçip hangi parsele ne ekebileceğini gördüğü web sitesi.", Category = web, ImageUrl = "Content/projeler/tarim.jpg" });
 
             context.Skills.Add(new Skill { Name = "C#", Level = 70 });
             context.Skills.Add(new Skill { Name = "ASP.NET", Level = 60 });

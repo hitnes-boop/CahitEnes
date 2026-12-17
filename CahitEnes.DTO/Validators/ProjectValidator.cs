@@ -14,6 +14,8 @@ namespace CahitEnes.DTO.Validators
             RuleFor(x => x.CategoryId).GreaterThan(0).WithMessage("Kategori seçin");
             RuleFor(x => x.GithubUrl).Must(u => string.IsNullOrEmpty(u) || u.StartsWith("https://"))
                 .WithMessage("GitHub adresi https:// ile başlamalı");
+            RuleFor(x => x.ImageUrl).Must(u => string.IsNullOrEmpty(u) || u.StartsWith("https://") || u.StartsWith("Content/"))
+                .WithMessage("Görsel adresi https:// ya da Content/ ile başlamalı");
         }
     }
 }

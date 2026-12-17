@@ -46,6 +46,7 @@ namespace CahitEnes.UI.Yonetim
                 Title = txtTitle.Text.Trim(),
                 Description = txtDescription.Text.Trim(),
                 GithubUrl = txtGithubUrl.Text.Trim(),
+                ImageUrl = txtImageUrl.Text.Trim(),
                 CategoryId = int.Parse(ddlCategoryId.SelectedValue)
             };
 
@@ -87,6 +88,7 @@ namespace CahitEnes.UI.Yonetim
                 txtTitle.Text = dto.Title;
                 txtDescription.Text = dto.Description;
                 txtGithubUrl.Text = dto.GithubUrl;
+                txtImageUrl.Text = dto.ImageUrl;
                 ddlCategoryId.SelectedValue = dto.CategoryId.ToString();
             }
         }
@@ -109,6 +111,7 @@ namespace CahitEnes.UI.Yonetim
             txtTitle.Text = "";
             txtDescription.Text = "";
             txtGithubUrl.Text = "";
+            txtImageUrl.Text = "";
             ddlCategoryId.SelectedIndex = 0;
         }
     }

@@ -18,6 +18,17 @@ namespace CahitEnes.Business.Concrete
         {
         }
 
+        // Yönetici mesajı okuduğunda işaretlenir
+        public void MarkRead(int id)
+        {
+            var message = Repository.Get(x => x.Id == id);
+            if (message == null)
+                return;
+
+            message.IsRead = true;
+            Repository.Update(message);
+        }
+
         protected override int GetId(MessageDto dto)
         {
             return dto.Id;
@@ -30,7 +41,9 @@ namespace CahitEnes.Business.Concrete
                 Id = entity.Id,
                 Name = entity.Name,
                 Email = entity.Email,
+                Subject = entity.Subject,
                 Content = entity.Content,
+                IsRead = entity.IsRead,
                 CreatedDate = entity.CreatedDate
             };
         }
@@ -39,7 +52,9 @@ namespace CahitEnes.Business.Concrete
         {
             entity.Name = dto.Name;
             entity.Email = dto.Email;
+            entity.Subject = dto.Subject;
             entity.Content = dto.Content;
+            entity.IsRead = dto.IsRead;
             entity.CreatedDate = dto.CreatedDate;
         }
     }

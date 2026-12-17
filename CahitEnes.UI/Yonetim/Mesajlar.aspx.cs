@@ -24,12 +24,17 @@ namespace CahitEnes.UI.Yonetim
 
         protected void gvList_RowCommand(object sender, GridViewCommandEventArgs e)
         {
-            if (e.CommandName != "Sil")
+            if (e.CommandName != "Sil" && e.CommandName != "Oku")
                 return;
+
+            var id = Convert.ToInt32(e.CommandArgument);
 
             using (var service = new MessageService())
             {
-                service.Delete(Convert.ToInt32(e.CommandArgument));
+                if (e.CommandName == "Sil")
+                    service.Delete(id);
+                else
+                    service.MarkRead(id);
             }
 
             LoadList();

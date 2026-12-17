@@ -1,7 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<preserve resultType="3" virtualPath="/C:/Program Files/Git/Yonetim/Deneyimler.aspx" hash="20caeae2" filehash="cda769555658a3c6" flags="110000" assembly="App_Web_fuln2tod" type="ASP.yonetim_deneyimler_aspx">
-    <filedeps>
-        <filedep name="/C:/Program Files/Git/Yonetim/Deneyimler.aspx" />
-        <filedep name="/C:/Program Files/Git/Yonetim/Yonetim.Master" />
-    </filedeps>
-</preserve>

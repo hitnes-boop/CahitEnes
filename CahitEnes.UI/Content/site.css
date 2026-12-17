@@ -87,3 +87,9 @@ h1, h2, h3, .mono { font-family: Georgia, "Times New Roman", serif; }
 
 /* Kenar çubuğundaki fotoğraf */
 .photo { width: 150px; height: 150px; flex-shrink: 0; margin-bottom: 20px; border: 3px solid #f2b8a6; border-radius: 50%; object-fit: cover; }
+
+/* Mesaj durum etiketleri (yönetim) */
+.tag { padding: 3px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; }
+.tag.new { background: #fde6df; color: #b93a17; }
+.tag.read { background: #e3f1ee; color: #0f766e; }
+.project a { margin-right: 14px; }

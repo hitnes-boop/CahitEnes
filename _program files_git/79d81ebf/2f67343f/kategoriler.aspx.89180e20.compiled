@@ -1,7 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<preserve resultType="3" virtualPath="/C:/Program Files/Git/Yonetim/Kategoriler.aspx" hash="20caeae2" filehash="f45e1f24580ee11" flags="110000" assembly="App_Web_fuln2tod" type="ASP.yonetim_kategoriler_aspx">
-    <filedeps>
-        <filedep name="/C:/Program Files/Git/Yonetim/Kategoriler.aspx" />
-        <filedep name="/C:/Program Files/Git/Yonetim/Yonetim.Master" />
-    </filedeps>
-</preserve>

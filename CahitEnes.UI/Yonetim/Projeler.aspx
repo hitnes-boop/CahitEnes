@@ -10,6 +10,8 @@
         <asp:TextBox ID="txtDescription" runat="server" CssClass="form-control mb-2" TextMode="MultiLine" Rows="3" />
         <label>GitHub adresi (isteğe bağlı)</label>
         <asp:TextBox ID="txtGithubUrl" runat="server" CssClass="form-control mb-2" />
+        <label>Görsel adresi (ör. Content/projeler/resim.jpg)</label>
+        <asp:TextBox ID="txtImageUrl" runat="server" CssClass="form-control mb-2" />
         <label>Kategori</label>
         <asp:DropDownList ID="ddlCategoryId" runat="server" CssClass="form-select mb-2" />
         <asp:Button ID="btnSave" runat="server" Text="Kaydet" CssClass="btn btn-primary" OnClick="btnSave_Click" />

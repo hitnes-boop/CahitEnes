@@ -51,6 +51,7 @@ namespace CahitEnes.Business.Concrete
                 Title = entity.Title,
                 Description = entity.Description,
                 GithubUrl = entity.GithubUrl,
+                ImageUrl = entity.ImageUrl,
                 CategoryId = entity.CategoryId
             };
         }
@@ -60,6 +61,7 @@ namespace CahitEnes.Business.Concrete
             entity.Title = dto.Title;
             entity.Description = dto.Description;
             entity.GithubUrl = dto.GithubUrl;
+            entity.ImageUrl = dto.ImageUrl;
             entity.CategoryId = dto.CategoryId;
         }
     }

@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Cahit Enes Hosanlı - Portfolyo</title>
     <link rel="stylesheet" href="Content/bootstrap.min.css" />
-    <link rel="stylesheet" href="Content/site.css?t=3" />
+    <link rel="stylesheet" href="Content/site.css?t=12" />
 </head>
 <body class="site">
     <form id="form1" runat="server">
         <aside class="side">
-            <img class="photo" src="Content/foto.jpg?v=4" alt="Cahit Enes Hosanlı" />
+            <asp:Image ID="imgPhoto" runat="server" CssClass="photo" />
             <div class="name"><asp:Literal ID="litName" runat="server" Mode="Encode" /></div>
             <div class="job"><asp:Literal ID="litTitle" runat="server" Mode="Encode" /></div>
             <nav class="links">
@@ -52,6 +52,8 @@
                                 <p><%#: Eval("Description") %></p>
                                 <asp:HyperLink runat="server" NavigateUrl='<%# Eval("GithubUrl") %>' Text="GitHub"
                                     Visible='<%# !string.IsNullOrEmpty((string)Eval("GithubUrl")) %>' />
+                                <asp:HyperLink runat="server" NavigateUrl='<%# Eval("ImageUrl") %>' Text="Görsel" Target="_blank"
+                                    Visible='<%# !string.IsNullOrEmpty((string)Eval("ImageUrl")) %>' />
                             </div>
                             <span class="category"><%#: Eval("CategoryName") %></span>
                         </div>
@@ -85,6 +87,7 @@
                         <div class="col-md-6"><asp:TextBox ID="txtName" runat="server" CssClass="form-control" placeholder="Adınız" /></div>
                         <div class="col-md-6"><asp:TextBox ID="txtEmail" runat="server" CssClass="form-control" placeholder="E-posta adresiniz" /></div>
                     </div>
+                    <asp:TextBox ID="txtSubject" runat="server" CssClass="form-control mb-2" placeholder="Konu" />
                     <asp:TextBox ID="txtContent" runat="server" CssClass="form-control mb-3" TextMode="MultiLine" Rows="4" placeholder="Mesajınız" />
                     <asp:Button ID="btnSend" runat="server" Text="Mesajı Gönder" CssClass="send" OnClick="btnSend_Click" />
                 </div>

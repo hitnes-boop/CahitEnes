@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Yönetim Girişi</title>
     <link rel="stylesheet" href="Content/bootstrap.min.css" />
-    <link rel="stylesheet" href="Content/site.css?t=2" />
+    <link rel="stylesheet" href="Content/site.css?t=12" />
 </head>
 <body class="site admin login">
     <form id="form1" runat="server">

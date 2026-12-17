@@ -34,7 +34,8 @@ namespace CahitEnes.UI.Yonetim
                 Title = txtTitle.Text.Trim(),
                 Description = txtDescription.Text.Trim(),
                 Email = txtEmail.Text.Trim(),
-                GithubUrl = txtGithubUrl.Text.Trim()
+                GithubUrl = txtGithubUrl.Text.Trim(),
+                ImageUrl = txtImageUrl.Text.Trim()
             };
 
             using (var service = new AboutService())
@@ -77,6 +78,7 @@ namespace CahitEnes.UI.Yonetim
                 txtDescription.Text = dto.Description;
                 txtEmail.Text = dto.Email;
                 txtGithubUrl.Text = dto.GithubUrl;
+                txtImageUrl.Text = dto.ImageUrl;
             }
         }
 
@@ -100,6 +102,7 @@ namespace CahitEnes.UI.Yonetim
             txtDescription.Text = "";
             txtEmail.Text = "";
             txtGithubUrl.Text = "";
+            txtImageUrl.Text = "";
         }
     }
 }

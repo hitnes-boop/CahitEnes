@@ -32,7 +32,8 @@ namespace CahitEnes.Business.Concrete
                 Title = entity.Title,
                 Description = entity.Description,
                 Email = entity.Email,
-                GithubUrl = entity.GithubUrl
+                GithubUrl = entity.GithubUrl,
+                ImageUrl = entity.ImageUrl
             };
         }
 
@@ -43,6 +44,7 @@ namespace CahitEnes.Business.Concrete
             entity.Description = dto.Description;
             entity.Email = dto.Email;
             entity.GithubUrl = dto.GithubUrl;
+            entity.ImageUrl = dto.ImageUrl;
         }
     }
 }
