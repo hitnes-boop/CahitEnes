@@ -1,19 +1,19 @@
 ﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Yonetim.Master.cs" Inherits="CahitEnes.UI.Yonetim.YonetimMaster" %>
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-bs-theme="dark">
 <head runat="server">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Yönetim Paneli</title>
     <link rel="stylesheet" href="../Content/bootstrap.min.css" />
-    <link rel="stylesheet" href="../Content/site.css" />
+    <link rel="stylesheet" href="../Content/site.css?v=4" />
 </head>
 <body class="site admin">
     <form id="form1" runat="server">
         <nav class="top mb-4">
             <div class="container">
-                <span class="brand">Yönetim Paneli</span>
-                <div>
+                <span class="brand">Yönetim<b>.</b></span>
+                <div class="links">
                 <a href="Hakkimda.aspx">Hakkımda</a>
                 <a href="Kategoriler.aspx">Kategoriler</a>
                 <a href="Projeler.aspx">Projeler</a>
