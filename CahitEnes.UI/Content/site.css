@@ -1,4 +1,4 @@
-/* Açık renkli, sol kenar çubuklu tasarım */
+﻿/* Açık renkli, sol kenar çubuklu tasarım */
 :root { --kagit: #f7f5f0; --beyaz: #ffffff; --murekkep: #16211f; --soluk: #5f6d69; --cizgi: #e2ded3; --yesil: #0f766e; --mercan: #e4572e; }
 html { scroll-behavior: smooth; }
 .site { background: var(--kagit); color: var(--murekkep); font-family: "Segoe UI", system-ui, sans-serif; }
@@ -84,3 +84,6 @@ h1, h2, h3, .mono { font-family: Georgia, "Times New Roman", serif; }
   .timeline { grid-template-columns: 1fr; gap: 4px; }
   .login { background: #10332f; }
 }
+
+/* Kenar çubuğundaki fotoğraf */
+.photo { width: 150px; height: 150px; flex-shrink: 0; margin-bottom: 20px; border: 3px solid #f2b8a6; border-radius: 50%; object-fit: cover; }

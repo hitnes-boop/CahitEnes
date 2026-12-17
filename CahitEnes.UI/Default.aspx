@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Cahit Enes Hosanlı - Portfolyo</title>
     <link rel="stylesheet" href="Content/bootstrap.min.css" />
-    <link rel="stylesheet" href="Content/site.css?t=2" />
+    <link rel="stylesheet" href="Content/site.css?t=3" />
 </head>
 <body class="site">
     <form id="form1" runat="server">
         <aside class="side">
-            <div class="mono">CE</div>
+            <img class="photo" src="Content/foto.jpg?v=4" alt="Cahit Enes Hosanlı" />
             <div class="name"><asp:Literal ID="litName" runat="server" Mode="Encode" /></div>
             <div class="job"><asp:Literal ID="litTitle" runat="server" Mode="Encode" /></div>
             <nav class="links">

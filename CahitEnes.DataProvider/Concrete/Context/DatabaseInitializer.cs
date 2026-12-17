@@ -14,7 +14,8 @@ namespace CahitEnes.DataProvider.Concrete.Context
                 FullName = "Cahit Enes Hosanlı",
                 Title = "Yazılım Geliştirici Adayı",
                 Description = "Ben Cahit Enes Hosanlı. Manisa Celal Bayar Üniversitesi'nde Bilgisayar Programcılığı okuyorum. Yazılım geliştirmeyle ilgileniyor, C#, ASP.NET ve veritabanı konularında kendimi geliştiriyorum.",
-                Email = "eneshosanli60@gmail.com"
+                Email = "eneshosanli60@gmail.com",
+                GithubUrl = "https://github.com/hitnes-boop"
             });
 
             var web = new Category { Name = "Web" };
