@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using CahitEnes.Business.Abstract;
 using CahitEnes.DataProvider.Abstract;
@@ -36,6 +37,32 @@ namespace CahitEnes.Business.Concrete
             }
 
             return list;
+        }
+
+        // Projenin ekran görüntüleri, görseliyle aynı adı taşıyan klasörde durur.
+        // Örnek: Content/projeler/tarim.jpg -> Content/projeler/tarim klasörü
+        // "01 Ana Sayfa.jpg" dosyasında 01 sırayı, kalanı başlığı belirler.
+        public List<ProjectImageDto> GetImages(ProjectDto project, string siteFolder)
+        {
+            var images = new List<ProjectImageDto>();
+            if (string.IsNullOrEmpty(project.ImageUrl) || !project.ImageUrl.StartsWith("Content/projeler/"))
+                return images;
+
+            var folderUrl = project.ImageUrl.Replace(".jpg", "");
+            var folder = Path.Combine(siteFolder, folderUrl);
+            if (!Directory.Exists(folder))
+                return images;
+
+            foreach (var file in Directory.GetFiles(folder, "*.jpg").OrderBy(x => x))
+            {
+                images.Add(new ProjectImageDto
+                {
+                    Title = Path.GetFileNameWithoutExtension(file).Substring(3),
+                    Url = folderUrl + "/" + Path.GetFileName(file)
+                });
+            }
+
+            return images;
         }
 
         protected override int GetId(ProjectDto dto)

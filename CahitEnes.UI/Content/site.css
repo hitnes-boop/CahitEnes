@@ -92,4 +92,15 @@ h1, h2, h3, .mono { font-family: Georgia, "Times New Roman", serif; }
 .tag { padding: 3px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; }
 .tag.new { background: #fde6df; color: #b93a17; }
 .tag.read { background: #e3f1ee; color: #0f766e; }
-.project a { margin-right: 14px; }
+.site a.project { color: var(--murekkep); text-decoration: none; }
+.project:hover h3 { color: var(--yesil); }
+
+
+/* Proje sayfası: ekran görüntüsü kartları */
+.shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 22px; }
+.site a.shot { color: var(--murekkep); text-decoration: none; }
+.shot img { display: block; width: 100%; aspect-ratio: 7 / 5; object-fit: cover; object-position: top left; margin-bottom: 10px; border: 1px solid var(--cizgi); border-radius: 12px; background: var(--beyaz); }
+.shot:hover img { border-color: var(--yesil); }
+.shot:hover span { color: var(--yesil); }
+.lead-text { max-width: 620px; margin-bottom: 32px; color: var(--soluk); }
+@media (max-width: 800px) { .shots { grid-template-columns: 1fr; } }

@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Cahit Enes Hosanlı - Portfolyo</title>
     <link rel="stylesheet" href="Content/bootstrap.min.css" />
-    <link rel="stylesheet" href="Content/site.css?t=12" />
+    <link rel="stylesheet" href="Content/site.css?t=14" />
 </head>
 <body class="site">
     <form id="form1" runat="server">
@@ -45,18 +45,14 @@
                 <h2><small>01</small>Projelerim</h2>
                 <asp:Repeater ID="rptProjects" runat="server">
                     <ItemTemplate>
-                        <div class="project">
+                        <a class="project" href='Proje.aspx?id=<%# Eval("Id") %>'>
                             <span class="number"><%# (Container.ItemIndex + 1).ToString("00") %></span>
                             <div>
                                 <h3><%#: Eval("Title") %></h3>
                                 <p><%#: Eval("Description") %></p>
-                                <asp:HyperLink runat="server" NavigateUrl='<%# Eval("GithubUrl") %>' Text="GitHub"
-                                    Visible='<%# !string.IsNullOrEmpty((string)Eval("GithubUrl")) %>' />
-                                <asp:HyperLink runat="server" NavigateUrl='<%# Eval("ImageUrl") %>' Text="Görsel" Target="_blank"
-                                    Visible='<%# !string.IsNullOrEmpty((string)Eval("ImageUrl")) %>' />
                             </div>
                             <span class="category"><%#: Eval("CategoryName") %></span>
-                        </div>
+                        </a>
                     </ItemTemplate>
                 </asp:Repeater>
             </section>

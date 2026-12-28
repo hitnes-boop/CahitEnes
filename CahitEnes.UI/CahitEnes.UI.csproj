@@ -32,6 +32,10 @@
     <Content Include="Content\projeler\alerjenhat.jpg" />
     <Content Include="Content\projeler\randevu.jpg" />
     <Content Include="Content\projeler\tarim.jpg" />
+    <Content Include="Content\projeler\*\*.jpg" />
+    <Content Include="Proje.aspx" />
+    <Compile Include="Proje.aspx.cs"><DependentUpon>Proje.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
+    <Compile Include="Proje.aspx.designer.cs"><DependentUpon>Proje.aspx</DependentUpon></Compile>
     <Content Include="Default.aspx" />
     <Compile Include="Default.aspx.cs"><DependentUpon>Default.aspx</DependentUpon><SubType>ASPXCodeBehind</SubType></Compile>
     <Compile Include="Default.aspx.designer.cs"><DependentUpon>Default.aspx</DependentUpon></Compile>
